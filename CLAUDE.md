@@ -10,8 +10,10 @@ Two sites live in this repo:
   `yaelbrinkert/fortnite-archives` project and falls back to an original hand-drawn SVG
   island if that image can't load. Do not commit Epic Games imagery into this repo, and
   keep the Epic fan-content disclaimer visible on the page.
-  Content mirrors Ali's resume: Visa (SWE, Jun 2026–), Cronys co-founder (Mar 2026–),
-  Vantor, CUChange, ReportsNow; CU Boulder grad May 2026 (GPA 3.7). Update panels when
+  Content mirrors Ali's resume (Dec 2026): OpenFloor co-founder and CEO (Jun 2026–),
+  Visa (SWE II, Jun 2026–), Vantor, CUChange, ReportsNow; CU Boulder grad May 2026
+  (CS, biochem minor, GPA 3.7). This folder is the dev copy of the live site in
+  `Ali-Haroon3/aliharoon.github.io` (www.ali-haroon.com); keep the two in sync. Update panels when
   Ali shares a new resume. His phone number stays OFF the site (spam), even though it
   is on the resume.
 
